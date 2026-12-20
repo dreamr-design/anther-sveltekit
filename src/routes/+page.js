@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Anther Flower Studio: seasonal flowers, weekly, from Kensington","description":"Anther is an editorial flower studio in Kensington, Philadelphia. Weekly and fortnightly flower subscriptions, weddings and events, and workshops, all grown within 60 miles."});
